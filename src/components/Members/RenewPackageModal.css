@@ -1,0 +1,109 @@
+/* Renew Package Modal Styles */
+.renew-modal {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-xl);
+  width: 100%;
+  max-width: 600px;
+  max-height: 90vh;
+  overflow-y: auto;
+  animation: modalSlideIn 0.3s ease-out;
+}
+
+.package-options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.package-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  border: 2px solid var(--gray-200);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  position: relative;
+}
+
+.package-option:hover {
+  border-color: var(--sage-light);
+  background: var(--beige-light);
+}
+
+.package-option input[type="radio"] {
+  margin: 0;
+}
+
+.package-option input[type="radio"]:checked + .option-content {
+  color: var(--sage-dark);
+}
+
+.package-option:has(input[type="radio"]:checked) {
+  border-color: var(--sage-green);
+  background: rgba(90, 107, 91, 0.1);
+}
+
+.package-option .checkmark {
+  color: var(--sage-green);
+  font-size: 20px;
+  font-weight: bold;
+  margin-left: auto;
+}
+
+.no-packages {
+  padding: 20px;
+  text-align: center;
+  color: var(--gray-600);
+  background: var(--beige-light);
+  border-radius: var(--radius-md);
+}
+
+.renew-btn {
+  background: linear-gradient(135deg, var(--sage-green) 0%, var(--sage-dark) 100%);
+  color: var(--white);
+  padding: 12px 24px;
+  border: none;
+  border-radius: var(--radius-md);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  min-width: 120px;
+}
+
+.renew-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.renew-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.cancel-btn {
+  background: var(--gray-100);
+  color: var(--gray-700);
+  padding: 12px 24px;
+  border: none;
+  border-radius: var(--radius-md);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  min-width: 100px;
+}
+
+.cancel-btn:hover:not(:disabled) {
+  background: var(--gray-200);
+  color: var(--gray-800);
+}
+
+.cancel-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
